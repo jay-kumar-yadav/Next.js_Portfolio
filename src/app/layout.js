@@ -5,7 +5,7 @@ import TransitionProvider from "@/src/components/transitionProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Lama Dev Portfolio App",
+  title: "Jay kumar yadav Portfolio App",
   description: "The best animated portfolio page",
 };
 
